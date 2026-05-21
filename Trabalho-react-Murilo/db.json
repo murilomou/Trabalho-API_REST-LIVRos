@@ -1,0 +1,12 @@
+{
+  "livros": [
+    {
+      "titulo": "aaaa",
+      "autor": "aaaa",
+      "ano": "111",
+      "genero": "aaaa",
+      "id": "IqbFVskDqJ8"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
